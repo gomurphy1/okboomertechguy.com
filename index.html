@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OK Boomer Tech Guy</title>
+<meta name="description" content="Patient, in-home tech help for older adults in Chesterfield, Ballwin and Town and Country: Wi-Fi, phones, computers, printers and TVs. Plain English, at your pace.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://okboomertechguy.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://okboomertechguy.com/">
+<meta property="og:title" content="OK Boomer Tech Guy, your tech guy">
+<meta property="og:description" content="Patient, in-home tech help for older adults in Chesterfield, Ballwin and Town and Country. Army veteran owned and operated.">
+<meta property="og:image" content="https://okboomertechguy.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,800&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday and warm: a neighbor you can trust, with a wink in the name
+   IDEA a house-call sign and the one-page promise sheet a good tradesman leaves on your kitchen table
+   PICTURE the "I can help with" checklist card from the Facebook cover
+   COLOUR cobalt field, white paper, sunshine yellow for the phone number and what matters
+   TYPE Archivo wide 800 for the sign, Atkinson Hyperlegible (made for low vision) for reading
+   LAYOUT laptop: title and phone left, picture right inside one cobalt band; phone: title, picture, call button */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1430);--ink:light-dark(#0c1430,#f4f6ff);--soft:light-dark(#3a4466,#c3cae6);--blue:#1f45c9;--blue2:light-dark(#e8eeff,#16214a);--sun:#ffd23f;--red:#d4282f;--line:light-dark(#c9d2ee,#2c3a6e)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:20px/1.6 "Atkinson Hyperlegible",Verdana,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,"Arial Black",Impact,sans-serif;font-stretch:112%;font-weight:800;line-height:1.08;letter-spacing:-.01em;text-wrap:balance;margin:0}
+h2{font-size:clamp(32px,4.4vw,48px);margin-bottom:.4em}
+h3{font-size:26px;margin-bottom:.3em}
+p{margin:0 0 1em;max-width:62ch}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,18px)}
+.draft{background:var(--sun);color:#0c1430;font-size:17px;padding:10px max(5vw,18px);text-align:center}
+nav{position:sticky;top:0;z-index:5;background:var(--blue);color:#fff;border-bottom:3px solid var(--sun)}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 24px;padding:12px max(5vw,18px)}
+.logo{font-family:Archivo,"Arial Black",sans-serif;font-stretch:112%;font-weight:800;font-size:24px;text-decoration:none;line-height:1.1}
+.logo span{color:var(--sun)}
+.tag{display:block;font-family:"Atkinson Hyperlegible",Verdana,sans-serif;font-style:italic;font-weight:400;font-size:18px;color:#dfe6ff;margin-top:2px}
+.links{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:18px}
+@media(max-width:1320px){.links{display:none}}
+@media(min-width:701px){nav .wrap{flex-wrap:nowrap}.logo,nav .call{flex:none}.links{flex-wrap:nowrap;white-space:nowrap}}
+@media(max-width:600px){.banner .ph{font-size:15px;padding:8px 12px;top:58%}}
+.links a{text-decoration:none;padding:8px 0}
+.links a:hover{text-decoration:underline}
+.call{display:inline-flex;align-items:center;gap:12px;background:var(--sun);color:#0c1430;font-weight:700;text-decoration:none;border-radius:14px;padding:14px 24px;font-size:24px;white-space:nowrap;min-height:56px;border:3px solid #0c1430}
+.call:hover{background:#fff}
+.call:focus-visible,a:focus-visible{outline:4px solid var(--sun);outline-offset:3px}
+.call svg{width:26px;height:26px}
+nav .call{font-size:20px;padding:8px 16px;min-height:48px}
+.banner{position:relative;background:#cfe3c4;overflow:hidden}
+.banner img,.banner svg{display:block;width:100%;height:clamp(220px,34vw,460px);object-fit:cover;object-position:center 40%}
+.banner .ph{position:absolute;left:50%;top:66%;transform:translate(-50%,-50%);background:rgba(255,255,255,.92);color:#0c1430;border:3px dashed #0c1430;border-radius:14px;padding:12px 20px;font-size:18px;font-weight:700;text-align:center;max-width:min(90%,460px)}
+.serve{background:var(--sun);color:#0c1430;text-align:center;font-family:Archivo,"Arial Black",sans-serif;font-stretch:112%;font-weight:800;font-size:clamp(20px,2.6vw,30px);line-height:1.2;padding:16px max(5vw,18px);text-wrap:balance}
+.hero{background:var(--blue);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center}
+.hero h1{font-size:clamp(40px,5.6vw,68px);margin-bottom:.35em}
+.hero h1 em{font-style:normal;color:var(--sun)}
+.lead{font-size:clamp(21px,2vw,25px);max-width:30ch}
+.hero .note{font-size:18px;margin-top:14px;color:#dfe6ff}
+.vet{display:inline-flex;align-items:center;gap:10px;background:#fff;color:#0c1430;font-weight:700;font-size:18px;border-radius:999px;padding:6px 16px 6px 8px;margin-bottom:18px}
+.vet svg{width:30px;height:30px;flex:none}
+.art{width:100%;height:auto;display:block}
+.svc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:28px}
+.card{border:3px solid var(--ink);border-radius:18px;padding:26px 28px;background:var(--bg);display:flex;flex-direction:column}
+.card .ic{width:64px;height:64px;margin-bottom:12px}
+.card p{margin-bottom:.6em}
+.price{margin-top:auto;padding-top:10px;font-size:22px;font-weight:700}
+.price b{background:var(--sun);color:#0c1430;padding:2px 10px;border-radius:8px;white-space:nowrap}
+.hourly{margin-top:26px;padding:20px 26px;border-radius:18px;background:var(--blue2);display:flex;flex-wrap:wrap;gap:8px 40px;font-size:21px}
+.hourly strong{white-space:nowrap}
+.promise{background:var(--blue2)}
+.sheet{background:#fffdf4;color:#0c1430;border-radius:6px;padding:clamp(26px,4vw,48px);box-shadow:0 2px 0 #0c1430,8px 10px 0 rgba(12,20,48,.18);max-width:920px;margin:0 auto;border-top:14px solid var(--red)}
+.sheet h2{color:#0c1430}
+.sheet ol{margin:0;padding:0;list-style:none;counter-reset:p}
+.sheet li{counter-increment:p;display:grid;grid-template-columns:52px minmax(0,1fr);gap:14px;padding:16px 0;border-top:2px dashed #b9c1dd}
+.sheet li::before{content:counter(p);font-family:Archivo,sans-serif;font-weight:800;font-size:28px;width:48px;height:48px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center}
+.sheet li b{display:block;font-size:22px}
+.sign{margin-top:22px;font-style:italic;font-size:22px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:24px}
+.steps>div{border-top:6px solid var(--blue);padding-top:16px}
+.steps .n{font-family:Archivo,sans-serif;font-weight:800;font-size:54px;line-height:1;color:var(--blue)}
+:root[data-theme=dark] .steps .n{color:var(--sun)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .steps .n{color:var(--sun)}}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.box{border-radius:18px;padding:30px;background:var(--blue);color:#fff}
+.box.alt{background:var(--sun);color:#0c1430}
+.box ul{margin:0 0 1em;padding-left:1.2em}
+.about .wrap{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.photo{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:18px;border:4px solid var(--ink);box-shadow:10px 10px 0 var(--sun)}
+.area .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(24px,4vw,56px);align-items:center}
+.towns{list-style:none;padding:0;margin:0 0 1em;font-size:24px;font-weight:700}
+.towns li{padding:8px 0;border-bottom:2px solid var(--line)}
+.towns li::before{content:"";display:inline-block;width:14px;height:14px;border-radius:50%;background:var(--blue);margin-right:12px;vertical-align:1px}
+.map{width:100%;height:auto;display:block;border-radius:18px;border:3px solid var(--ink);--mapbg:#eef3e6}
+.map .ml{font:600 16px "Atkinson Hyperlegible",Verdana,sans-serif;fill:#0c1430;paint-order:stroke;stroke:#eef3e6;stroke-width:5px}
+.map .ml.main{font-size:21px;font-weight:700}
+.map .ml.sm{font-size:15px}
+.map .river{fill:#3f6fa8}
+.map .sh{font:700 14px Archivo,Verdana,sans-serif;stroke:none}
+@media(max-width:860px){.area .wrap{grid-template-columns:minmax(0,1fr)}}
+details{border-bottom:2px solid var(--line);padding:6px 0}
+details:first-of-type{border-top:2px solid var(--line)}
+summary{cursor:pointer;font-weight:700;font-size:22px;padding:14px 0;list-style-position:outside;margin-left:1.1em}
+details p{margin-left:1.1em}
+footer{background:#0c1430;color:#fff}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;align-items:center}
+footer h2{color:#fff}
+.small{font-size:17px;color:#c3cae6}
+@media(max-width:860px){.hero .wrap,.about .wrap,footer .wrap{grid-template-columns:minmax(0,1fr)}.hero .art{max-width:520px;margin:0 auto}.about .photo{max-width:280px}}
+@media(max-width:700px){.svc,.two,.steps{grid-template-columns:minmax(0,1fr)}.links{display:none}body{font-size:19px}.call{font-size:22px}}
+@media(prefers-reduced-motion:no-preference){.ring{animation:ring 2.4s ease-in-out infinite;transform-origin:50% 50%;transform-box:fill-box}@keyframes ring{0%,70%,100%{transform:rotate(0)}75%{transform:rotate(-8deg)}80%{transform:rotate(8deg)}85%{transform:rotate(-6deg)}90%{transform:rotate(4deg)}}}
+</style>
+</head>
+<body>
+
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="logo" href="#top">OK Boomer <span>Tech Guy</span><em class="tag">your tech guy</em></a>
+    <div class="links">
+      <a href="#promises">My promises</a>
+      <a href="#area">Where I go</a>
+      <a href="#about">About me</a>
+      <a href="#questions">Questions</a>
+    </div>
+    <a class="call" href="tel:+13146055168"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>(314) 605-5168</a>
+  </div>
+</nav>
+
+<!-- BANNER: when the Queeny Park photo is ready, add <div class="banner"><img src="queeny-park.jpg" alt="Ben smiling beside the Queeny Park entrance sign in West St. Louis County"></div> here -->
+<div class="serve">Serving Chesterfield, Ballwin and Town and Country</div>
+
+<header class="hero band" id="top">
+  <div class="wrap">
+    <div>
+      <div class="vet"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#1f45c9"/><path d="m16 6 2.9 6.2 6.6.7-5 4.5 1.4 6.6L16 20.6 10.1 24l1.4-6.6-5-4.5 6.6-.7z" fill="#ffd23f"/></svg>Army veteran owned and operated</div>
+      <h1>Patient tech help from <em>someone your age.</em></h1>
+      <p class="lead">I come to your home, fix it, and show you how, in plain English. No rushing, no jargon, and no one makes you feel foolish.</p>
+      <a class="call" href="tel:+13146055168"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call Ben: (314) 605-5168</a>
+      <p class="note">A real person answers. House calls in Chesterfield, Ballwin and Town and Country.</p>
+    </div>
+    <svg class="art" viewBox="0 0 600 620" role="img" aria-label="I can help with Wi-Fi, phones, computers, printers and TVs">
+      <circle cx="330" cy="310" r="300" fill="#2d58e6"/>
+      <g transform="translate(20 20)">
+      <rect x="10" y="14" width="560" height="580" rx="40" fill="#0c1430" opacity=".25"/>
+      <rect width="560" height="580" rx="40" fill="#fff"/>
+      <path d="M0 40a40 40 0 0 1 40-40h480a40 40 0 0 1 40 40v50H0z" fill="#ffd23f"/>
+      <text x="280" y="58" text-anchor="middle" font-family="Archivo,Arial Black,sans-serif" font-weight="800" font-stretch="112%" font-size="32" fill="#0c1430">I can help with</text>
+<g transform="translate(0 150)"><circle cx="70" cy="0" r="32" fill="#dfe6ff"/><g transform="translate(70 0) scale(.37)"><path d="M-52 -6a74 74 0 0 1 104 0M-34 14a48 48 0 0 1 68 0M-17 33a22 22 0 0 1 34 0" fill="none" stroke="#1f45c9" stroke-width="12" stroke-linecap="round"/><circle cy="50" r="9" fill="#1f45c9"/></g><text x="124" y="13" font-family="Archivo,Arial Black,sans-serif" font-weight="800" font-stretch="112%" font-size="36" fill="#0c1430">Wi-Fi</text><circle cx="490" cy="0" r="20" fill="#2fa34f"/><path d="M480 0l7 7 13-14" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(0 238)"><circle cx="70" cy="0" r="32" fill="#dfe6ff"/><g transform="translate(70 0) scale(.37)"><rect x="-32" y="-58" width="64" height="116" rx="12" fill="#1f45c9"/><rect x="-24" y="-44" width="48" height="84" rx="4" fill="#dfe6ff"/><circle cy="49" r="5" fill="#fff"/><path d="M-12 -2l9 9 17-18" fill="none" stroke="#2fa34f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></g><text x="124" y="13" font-family="Archivo,Arial Black,sans-serif" font-weight="800" font-stretch="112%" font-size="36" fill="#0c1430">Phones</text><circle cx="490" cy="0" r="20" fill="#2fa34f"/><path d="M480 0l7 7 13-14" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(0 326)"><circle cx="70" cy="0" r="32" fill="#dfe6ff"/><g transform="translate(70 0) scale(.37)"><rect x="-62" y="-50" width="124" height="80" rx="8" fill="#1f45c9"/><rect x="-52" y="-40" width="104" height="60" rx="3" fill="#dfe6ff"/><rect x="-76" y="34" width="152" height="16" rx="8" fill="#1f45c9"/></g><text x="124" y="13" font-family="Archivo,Arial Black,sans-serif" font-weight="800" font-stretch="112%" font-size="36" fill="#0c1430">Computers</text><circle cx="490" cy="0" r="20" fill="#2fa34f"/><path d="M480 0l7 7 13-14" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(0 414)"><circle cx="70" cy="0" r="32" fill="#dfe6ff"/><g transform="translate(70 0) scale(.37)"><rect x="-30" y="-58" width="60" height="34" rx="4" fill="#dfe6ff" stroke="#1f45c9" stroke-width="7"/><rect x="-58" y="-28" width="116" height="62" rx="12" fill="#1f45c9"/><circle cx="40" cy="-12" r="5" fill="#ffd23f"/><rect x="-32" y="14" width="64" height="44" rx="4" fill="#fff" stroke="#1f45c9" stroke-width="7"/><path d="M-18 30h36M-18 44h24" stroke="#1f45c9" stroke-width="5" stroke-linecap="round"/></g><text x="124" y="13" font-family="Archivo,Arial Black,sans-serif" font-weight="800" font-stretch="112%" font-size="36" fill="#0c1430">Printers</text><circle cx="490" cy="0" r="20" fill="#2fa34f"/><path d="M480 0l7 7 13-14" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(0 502)"><circle cx="70" cy="0" r="32" fill="#dfe6ff"/><g transform="translate(70 0) scale(.37)"><rect x="-62" y="-50" width="124" height="84" rx="10" fill="#1f45c9"/><rect x="-52" y="-40" width="104" height="64" rx="4" fill="#dfe6ff"/><path d="M-10 -24v32l26 -16z" fill="#1f45c9"/><path d="M-24 52h48M0 34v18" stroke="#1f45c9" stroke-width="8" stroke-linecap="round"/></g><text x="124" y="13" font-family="Archivo,Arial Black,sans-serif" font-weight="800" font-stretch="112%" font-size="36" fill="#0c1430">TVs</text><circle cx="490" cy="0" r="20" fill="#2fa34f"/><path d="M480 0l7 7 13-14" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g>
+      </g>
+    </svg>
+
+  </div>
+</header>
+
+<section class="band promise" id="promises">
+  <div class="sheet">
+    <h2>My promises to you, in writing</h2>
+    <p>Older folks have been told for years not to trust strangers who offer computer help. Good advice. Here is how I work, and I leave a signed copy of this page at every visit.</p>
+    <ol>
+      <li><div><b>I will never call you out of the blue.</b>I only help when you call me first. I will never ask to get into your computer from far away unless you called me.</div></li>
+      <li><div><b>I never handle your money.</b>I will never ask for bank or card numbers over the phone, and I never, ever take gift cards.</div></li>
+      <li><div><b>Your passwords stay yours.</b>I help you write them in your own notebook or a password keeper. I don't keep copies.</div></li>
+      <li><div><b>Family is welcome.</b>Your son, daughter or a friend is welcome to sit in, or join by phone.</div></li>
+      <li><div><b>A price up front and a written receipt.</b>You know the cost before I start, and you get a receipt for every payment.</div></li>
+      <li><div><b>A background check you can see.</b>Ask and I will show you my background check report.</div></li>
+    </ol>
+    <p class="sign">Ben, OK Boomer Tech Guy, your tech guy</p>
+  </div>
+</section>
+
+<section class="band" id="how">
+  <div class="wrap">
+    <h2>How it works</h2>
+    <div class="steps">
+      <div><div class="n">1</div><h3>You call me</h3><p>Tell me what's bothering you. I'll tell you the price before we set a time.</p></div>
+      <div><div class="n">2</div><h3>I come to your home</h3><p>We sit at your kitchen table. I fix it, then show you how, as many times as you like.</p></div>
+      <div><div class="n">3</div><h3>You keep the notes</h3><p>I leave simple written steps and a receipt, so you're not stuck next time.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap two">
+    <div class="box">
+      <h3>Live far from Mom or Dad?</h3>
+      <p>Many grown children live in another city from their parents. Call me, tell me what your parent needs, and I'll handle the visit and call you afterward to tell you what I did.</p>
+      <p><b>Gift certificates available.</b> Give Mom a tech checkup.</p>
+    </div>
+    <div class="box alt">
+      <h3>Free talks for your group</h3>
+      <p>I give free 45-minute talks at senior centers, libraries, churches and clubs. Popular topics:</p>
+      <ul><li>How to spot a phone scam</li><li>Cut your cable bill</li><li>Getting more out of your smartphone</li></ul>
+      <p>Call to book one for your group.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band area" id="area">
+  <div class="wrap">
+    <div>
+      <h2>Where I make house calls</h2>
+      <p>I come to you anywhere within about 6 miles, including:</p>
+      <ul class="towns"><li>Chesterfield</li><li>Ballwin</li><li>Town and Country</li></ul>
+      <p>Close by but just outside the circle? Call anyway. A small travel fee may apply.</p>
+      <p style="font-size:17px;color:var(--soft)">The map is approximate.</p>
+    </div>
+    <svg class="map" viewBox="0 0 640 520" role="img" aria-label="Map of the service area: a circle about 6 miles across from the center, covering Chesterfield, Ballwin and Town and Country in west St. Louis County">
+<rect width="640" height="520" fill="var(--mapbg)"/>
+<path d="M-43.1,-135.0 L120.3,4.4 L229.2,74.1 L356.3,97.3 L447.1,27.6 L501.5,-135.0" fill="none" stroke="#8fb8e8" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="16" y="69" class="ml river">Missouri River</text>
+<circle cx="320.0" cy="260.0" r="202.1" fill="#ffd23f" fill-opacity=".35" stroke="#1f45c9" stroke-width="4" stroke-dasharray="12 8"/>
+<path d="M-133.8,171.7 L120.3,181.0 L229.2,185.6 L301.8,190.3 L392.6,213.5 L465.2,236.8 L537.8,255.4 L683.1,264.6 L828.3,260.0" fill="none" stroke="#d4282f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity=".85"/>
+<path d="M519.7,-88.6 L519.7,50.9 L519.7,190.3 L537.8,329.7 L556.0,445.9 L574.1,608.6" fill="none" stroke="#d4282f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity=".85"/>
+<path d="M465.2,4.4 L447.1,143.8 L410.8,236.8 L410.8,329.7 L410.8,445.9 L447.1,608.6" fill="none" stroke="#8a93b3" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity=".85"/>
+<path d="M-43.1,364.6 L156.6,348.3 L265.5,343.7 L374.5,339.0 L483.4,334.4 L628.6,325.1" fill="none" stroke="#8a93b3" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity=".85"/>
+<path d="M229.2,143.8 L274.6,236.8 L292.8,329.7 L301.8,445.9" fill="none" stroke="#8a93b3" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity=".85"/>
+<g transform="translate(157 174)"><rect x="-17" y="-14" width="34" height="28" rx="7" fill="#1f45c9" stroke="#0c1430" stroke-width="2"/><text y="6" text-anchor="middle" class="sh" fill="#fff">64</text></g>
+<g transform="translate(525 97)"><rect x="-22" y="-14" width="43" height="28" rx="7" fill="#1f45c9" stroke="#0c1430" stroke-width="2"/><text y="6" text-anchor="middle" class="sh" fill="#fff">270</text></g>
+<g transform="translate(411 411)"><rect x="-22" y="-14" width="43" height="28" rx="7" fill="#fff" stroke="#0c1430" stroke-width="2"/><text y="6" text-anchor="middle" class="sh" fill="#0c1430">141</text></g>
+<circle cx="271" cy="183" r="7" fill="#0c1430"/>
+<text x="271" y="169" text-anchor="middle" class="ml main">Chesterfield</text>
+<circle cx="327" cy="341" r="7" fill="#0c1430"/>
+<text x="327" y="371" text-anchor="middle" class="ml main">Ballwin</text>
+<circle cx="478" cy="276" r="7" fill="#0c1430"/>
+<text x="478" y="306" text-anchor="middle" class="ml main">Town and Country</text>
+<circle cx="253" cy="346" r="4" fill="#0c1430"/>
+<text x="253" y="376" text-anchor="middle" class="ml ">Ellisville</text>
+<circle cx="394" cy="337" r="4" fill="#0c1430"/>
+<text x="394" y="323" text-anchor="middle" class="ml ">Manchester</text>
+<circle cx="552" cy="188" r="4" fill="#0c1430"/>
+<text x="552" y="174" text-anchor="middle" class="ml ">Creve Coeur</text>
+<path d="M24 494 h67" stroke="#0c1430" stroke-width="4"/><path d="M24 487 v14 M91 487 v14" stroke="#0c1430" stroke-width="3"/><text x="58" y="482" text-anchor="middle" class="ml sm">2 miles</text>
+<path d="M320 260 H118" stroke="#1f45c9" stroke-width="3" stroke-dasharray="6 6"/><text x="209" y="250" text-anchor="middle" class="ml">6 miles</text>
+</svg>
+
+  </div>
+</section>
+
+<section class="band about" id="about" style="background:var(--blue2)">
+  <div class="wrap">
+    <img class="photo" src="ben.jpg" width="800" height="1000" alt="Ben, the OK Boomer Tech Guy, smiling, in glasses and a sport coat in front of a green curtain">
+    <div>
+      <h2>Hi, I'm Ben.</h2>
+      <p class="lead" style="max-width:none">Army veteran. Retired St. Louis tech pro. Former Chesterfield Police Commissioner. Member, St. Nicholas Greek Orthodox Church. Husband, father and grandfather. Now I'm helping my neighbors and fellow seniors feel at home with technology.</p>
+      <p>I've been an early adopter my whole life. I started out programming my TRS-80 back in the '70s, and in college in the '80s I used it to solve econometrics problems in my graduate coursework. Later, I was one of the first website developers in the area, publishing ChesterfieldNews.com in the late '90s. I'm also an entrepreneur who has started several technology companies, including St. Louis Wi-Fi, and I was the first contractor in St. Louis for Charter Communications in high-speed data for business. I ran the IT department at MC<sup>2</sup> in St. Louis, and I've served my community as a Chesterfield Charter Commissioner, too. When Bitcoin came along, I was early to that too. I've run a Bitcoin node from my home for years, so I know the scams to watch for. Today I'm hands-on with developing AI agents to simplify my life, which frees up the time I need to help you.</p>
+      <p>Whether it's a new phone, a slow computer or a scam email that doesn't look right, I'll sit down with you, fix it and explain it in plain English. No jargon, and no talking down.</p>
+      <p>Yes, I'm a boomer too, and proud of it. I know what it's like when a phone update moves every button, or when the cable bill creeps up again and nobody at the company will give you a straight answer.</p>
+      <a class="call" href="tel:+13146055168">Call Ben: (314) 605-5168</a>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="questions">
+  <div class="wrap" style="max-width:900px">
+    <h2>Common questions</h2>
+    <details><summary>Why "OK Boomer"?</summary><p>Younger people say it to brush us off. I took it back. I'm the boomer who knows tech, and I'll never brush you off.</p></details>
+    <details><summary>Do I have to have a computer?</summary><p>No. Most of my visits are about phones, tablets, TVs and Wi-Fi. If it plugs in or has a screen, ask me.</p></details>
+    <details><summary>How do I pay?</summary><p>Cash, check, card, Venmo or PayPal at the end of the visit. You get a written receipt every time. I never take gift cards.</p></details>
+    <details><summary>What if you can't fix it?</summary><p>I'll tell you plainly. If I can't solve it, you don't pay for the time spent on it.</p></details>
+    <details><summary>Someone called saying they're from tech support. Was that you?</summary><p>No. I never call people who haven't called me first. Hang up, and call me if you're worried.</p></details>
+  </div>
+</section>
+
+<footer class="band">
+  <div class="wrap">
+    <div>
+      <h2>Stuck with something? Give me a call.</h2>
+      <p>If I miss your call, leave a message and I'll call you back.</p>
+      <p>Email: <a href="mailto:ben@okboomertechguy.com">ben@okboomertechguy.com</a><br>Facebook: <a href="https://www.facebook.com/okboomertechguy">facebook.com/okboomertechguy</a></p>
+    </div>
+    <div>
+      <a class="call" href="tel:+13146055168">(314) 605-5168</a>
+      <p class="small" style="margin-top:18px">OK Boomer Tech Guy, <em>your tech guy</em><br>okboomertechguy.com<br>Army veteran-owned, in-home tech help for older adults</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
